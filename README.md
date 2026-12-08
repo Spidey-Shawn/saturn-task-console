@@ -4,9 +4,10 @@
 
 当前公开版本：**v.1.0**
 
-![土星](docs/saturn.png)
+<img width="848" height="420" alt="saturn" src="https://github.com/user-attachments/assets/7cf80be5-9070-45c9-acd3-533f1b59b565" />
 
-![展开的卫星](docs/moons.png)
+<img width="1036" height="1071" alt="moons" src="https://github.com/user-attachments/assets/19615bd2-6955-440f-a62b-39dc7b327d58" />
+
 
 ## 能做什么
 
