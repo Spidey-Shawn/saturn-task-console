@@ -35,7 +35,9 @@ macOS 安装包：
 npm run tauri:build
 ```
 
-Windows 安装包需要在 Windows 上构建，或使用带 WebView2 的交叉编译环境。运行时需要 [WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+Windows 安装包：<br>
+
+解压后直接双击里面的 Saturn Task Console.exe，Windows 10 或 11 需要系统里已有 WebView2：[WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## Note
 ## 说明
