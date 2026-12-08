@@ -37,7 +37,7 @@ npm run tauri:build
 
 Windows 安装包：<br>
 
-解压后直接双击里面的 Saturn Task Console.exe，Windows 10 或 11 需要系统里已有 WebView2：[WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
+解压后直接双击里面的 **Saturn Task Console.exe**，Windows 10 或 11 需要系统里已安装 WebView2：[WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。
 
 ## Note
 ## 说明
